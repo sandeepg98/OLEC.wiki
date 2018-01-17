@@ -15,9 +15,9 @@ o Voter  :
 - View results 
  
 o Candidate : 
-View a Timeline for upcoming elections  
+- View a Timeline for upcoming elections  
 - View any candidates profile 
--Upload election campaign poster or vision 
+- Upload election campaign poster or vision 
 - Withdraw nomination 
 - Cast vote 
 - Update profile 
