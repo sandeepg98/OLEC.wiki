@@ -6,6 +6,7 @@ o Administrator  :
  - Start/stop elections 
  - View and announce results 
  
+
 o Voter  : 
 - View a Timeline for upcoming elections  
 - View any candidates profile 
@@ -14,6 +15,7 @@ o Voter  :
 - Update his/her profile 
 - View results 
  
+
 o Candidate : 
 - View a Timeline for upcoming elections  
 - View any candidates profile 
