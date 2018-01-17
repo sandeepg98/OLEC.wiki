@@ -1,11 +1,11 @@
 o Administrator :
 
-Creating notices that are public to all
-Add/Remove elections(positions)
-Upload/download/delete student data in bulk
-Open/close student registrations
-Start/stop elections
-View and announce results
+-Creating notices that are public to all
+-Add/Remove elections(positions)
+-Upload/download/delete student data in bulk
+-Open/close student registrations
+-Start/stop elections
+-View and announce results
 o Voter :
 
 View a Timeline for upcoming elections
